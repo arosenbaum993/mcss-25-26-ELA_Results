@@ -48,11 +48,11 @@ variables = f"""
 }}
 html{{background:{c['ground']}}}
 body{{margin:0;color:{c['text']};font-family:{fonts['text']};line-height:1.5;-webkit-text-size-adjust:100%}}
-#dash-root{{max-width:1120px;margin:0 auto;padding:24px 20px 48px}}
+#dash-root{{max-width:1680px;margin:0 auto;padding:24px clamp(16px,4vw,72px) 48px}}
 [hidden]{{display:none !important}}
 button{{font:inherit}}
 #dash-root .mx-ghost{{opacity:.38}}
-.site-foot{{max-width:1120px;margin:0 auto;padding:0 20px 32px;color:{c['muted']};font-size:{sizes['caption']}}}
+.site-foot{{max-width:1680px;margin:0 auto;padding:0 clamp(16px,4vw,72px) 32px;color:{c['muted']};font-size:{sizes['caption']}}}
 @media print{{html{{background:#fff}}}}
 """
 
